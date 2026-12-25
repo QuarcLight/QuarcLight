@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img">
+  <defs>
+    <linearGradient id="surface" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#181719"/><stop offset=".58" stop-color="#0A0B10"/><stop offset="1" stop-color="#151519"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#6A6662"/><stop offset=".45" stop-color="#2E2E31"/><stop offset="1" stop-color="#6A6662"/></linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="268" rx="23"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="998" height="268" rx="23" fill="url(#surface)" stroke="url(#edge)" stroke-width="2"/>
+  <g clip-path="url(#frame)"><defs><linearGradient id="frame-quartz-left" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FBEFDC" stop-opacity=".88"/><stop offset=".52" stop-color="#FBEFDC" stop-opacity=".35"/><stop offset="1" stop-color="#FBEFDC" stop-opacity=".03"/></linearGradient><linearGradient id="frame-quartz-right" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FBEFDC" stop-opacity=".03"/><stop offset=".48" stop-color="#FBEFDC" stop-opacity=".34"/><stop offset="1" stop-color="#FBEFDC" stop-opacity=".90"/></linearGradient></defs>
+    <path d="M0 0 174 0 96 92 0 146Z" fill="url(#frame-quartz-left)"/>
+    <path d="M0 146 96 92 64 206 0 270Z" fill="#ACA9AD" fill-opacity=".11"/>
+    <path d="M174 0 96 92 0 146M96 92 64 206" fill="none" stroke="#FBEFDC" stroke-opacity=".34" stroke-width="1.5"/>
+    <path d="m1000 270-174 0 78-92 96-54Z" fill="url(#frame-quartz-right)"/>
+    <path d="m1000 124-96 54 32-114 64-64Z" fill="#D3CDC9" fill-opacity=".08"/>
+    <path d="m826 270 78-92 96-54m-96 54 32-114" fill="none" stroke="#FBEFDC" stroke-opacity=".34" stroke-width="1.5"/>
+  <path d="M0 0H52L0 36Z" fill="#FBEFDC" fill-opacity=".82"/><path d="M1000 270H948L1000 234Z" fill="#FBEFDC" fill-opacity=".82"/></g>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="500" y="75" font-size="42" font-weight="700" fill="#FBEFDC" letter-spacing="-1">Shape <tspan fill="#A6D4D8">QuarcLight</tspan> with us.</text>
+    <text x="500" y="112" font-size="20" fill="#D3CDC9">Follow development, share ideas and help shape what comes next.</text>
+    <text x="500" y="144" font-size="17" fill="#ACA9AD">Official community · News · Support · Early testing</text>
+    <rect x="381" y="176" width="238" height="58" rx="29" fill="#A6D4D8"/>
+    <text x="494" y="212" font-size="19" font-weight="700" fill="#0A0B10">Join Discord</text>
+    <path d="M561 205h14m-6-6 6 6-6 6" fill="none" stroke="#0A0B10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

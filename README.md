@@ -1,127 +1,89 @@
 <div align="center">
   <img src="assets/quarclight-banner.png" alt="QuarcLight" width="100%" />
-  <h1>QuarcLight</h1>
-  <p><strong>Your game. Your worlds. Your control.</strong></p>
-  <p>An independent, source-available Minecraft: Java Edition launcher in development.<br />
-  Carefully designed for performance, control and a modern player experience.</p>
+  <h2>Your game. Your worlds. Your control.</h2>
+  <p>An independent, source-available Minecraft: Java Edition launcher in development.</p>
   <p>
-    <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md"><img src="https://img.shields.io/badge/stage-pre--alpha-16CAE5?style=for-the-badge&labelColor=0D1017" alt="Stage: pre-alpha" /></a>
-    <a href="https://github.com/QuarcLight/QuarcLight/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/QuarcLight/QuarcLight/ci.yml?branch=main&style=for-the-badge&labelColor=0D1017" alt="CI status" /></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20NC%201.0.0-FBEFDC?style=for-the-badge&labelColor=0D1017" alt="PolyForm Noncommercial 1.0.0" /></a>
-    <a href="https://discord.gg/8RdsDNWYTj"><img src="https://img.shields.io/badge/Discord-join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1017" alt="Join the official QuarcLight Discord" /></a>
+    <a href="https://github.com/orgs/QuarcLight/projects/1"><img src="https://img.shields.io/badge/stage-pre--alpha-F9EEDE?style=for-the-badge&labelColor=0A0B10" alt="Pre-alpha" /></a>
+    <a href="https://github.com/QuarcLight/QuarcLight/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/QuarcLight/QuarcLight/ci.yml?branch=main&style=for-the-badge&labelColor=0A0B10&logo=github" alt="CI status" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20NC-F9EEDE?style=for-the-badge&labelColor=0A0B10" alt="PolyForm Noncommercial 1.0.0" /></a>
   </p>
-  <p><a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Roadmap</a> · <a href="https://discord.gg/8RdsDNWYTj">Official Discord</a> · <a href="https://github.com/QuarcLight/QuarcLight/issues">Issues</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="SECURITY.md">Security</a></p>
+  <p>
+    <a href="https://discord.gg/8RdsDNWYTj"><img src="https://img.shields.io/badge/COMMUNITY-JOIN%20DISCORD-F9EEDE?style=for-the-badge&logo=discord&logoColor=white&labelColor=0A0B10" alt="Join Discord" /></a>
+    <a href="https://github.com/orgs/QuarcLight/projects/1"><img src="https://img.shields.io/badge/EXPLORE-PUBLIC%20ROADMAP-F9EEDE?style=for-the-badge&logo=github&labelColor=0A0B10" alt="Public interactive roadmap" /></a>
+  </p>
+  <p><a href="https://github.com/orgs/QuarcLight/projects/1">Roadmap</a> · <a href="#quarclight-file-system">Architecture</a> · <a href="#development">Development</a> · <a href="https://discord.gg/8RdsDNWYTj">Discord</a></p>
 </div>
 
----
+<p align="center"><strong>Pre-alpha / Foundation</strong><br />
+The Rust workspace and diagnostic CLI are available for technical evaluation.<br />
+The desktop launcher and features below are planned; no public playable build is available yet.</p>
 
-> [!IMPORTANT]
-> **Pre-alpha / foundation.** The current repository contains a Rust workspace and diagnostic CLI, not a runnable Minecraft launcher. No official public launcher builds or release dates have been announced. Performance claims must be backed by repeatable measurements.
+<h2 align="center">Vision</h2>
 
-## The idea
+<p align="center">A modern, local-first launcher designed for fast installations,<br />manageable modpacks and safe world recovery.</p>
 
-Launching Minecraft should be simple. Managing dozens of mods, multiple installations and years of world history should not require guesswork.
+<div align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/readme/quarc-polished-vision-mobile.svg" />
+    <img src="assets/readme/quarc-polished-vision.svg" alt="Planned: measured performance, isolated instances and reversible updates, local world snapshots, and reproducible modpacks." width="100%" />
+  </picture>
+</div>
 
-QuarcLight aims to make the entire workflow predictable — from preparing a game instance to understanding an update and recovering from a failed change. We are starting with a small, testable core before adding the desktop interface and advanced tools.
+<p align="center">Performance will be evaluated against <a href="https://github.com/QuarcLight/roadmap/blob/main/PERFORMANCE.md">repeatable benchmarks</a>.<br />
+Accessibility, localization and customization are part of the <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">product roadmap</a>.</p>
 
-<table>
-<tr>
-<td width="50%"><strong>⚡ Performance</strong><br />Measure startup, memory, storage and download costs. Optimize across real workloads rather than chasing unsupported claims.</td>
-<td width="50%"><strong>◈ Control</strong><br />Isolated instances, reversible updates and local-first management to help protect valuable worlds and profiles.</td>
-</tr>
-<tr>
-<td><strong>✦ Clarity</strong><br />A modern, responsive interface for everyday players, modpack creators and power users.</td>
-<td><strong>🛡️ Transparency</strong><br />Public source, clear licensing, a roadmap, verified checks and private security reporting.</td>
-</tr>
-</table>
+<h2 align="center">Roadmap</h2>
 
-## What we're building
+<p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-assembled-roadmap-mobile.svg" /><img src="assets/readme/quarc-assembled-roadmap.svg" alt="Foundation is current; MVP, invited alpha, public beta and stable are planned." width="100%" /></picture></a></p>
 
-| Component | Direction | Status |
-| :--- | :--- | :---: |
-| **QuarcCore** | Shared Rust domain foundation and orchestration | Scaffold |
-| **Desktop launcher** | Modern interface for game instances and everyday play | Planned |
-| **QLFS** | Virtual storage layer, integrity checking, transactions and deduplication | Planned |
-| **World history** | Versioned world snapshots, comparison and safe recovery | Planned |
-| **Creator tools** | Reproducible modpacks, dependency analysis and update previews | Planned |
-| **Performance tooling** | Repeatable benchmarks and diagnostics | Planned |
+<p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><strong>Live project board →</strong></a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Release gates</a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/CHANGELOG.md">Changelog</a></p>
 
-**QLFS native formats (proposed):** `.qlprofile`, `.qlpack`, `.qlworld`, `.qlsnapshot` and `.qlmanifest`.
+<a name="quarclight-file-system"></a>
+<h2 align="center">QuarcLight File System</h2>
 
-QLFS is a planned application-level storage layer, not a replacement for your operating system's filesystem. Native formats, architecture and scope are subject to validation. See the [full public roadmap](https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md).
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-polished-qlfs-mobile.svg" /><img src="assets/readme/quarc-polished-qlfs.svg" alt="Planned QLFS architecture: portable manifests, transactional storage and compatible Minecraft files." width="100%" /></picture></p>
 
-## Repository
+<p align="center">QLFS is a proposed application-level storage layer, not an operating system filesystem.<br />It aims to make profiles, modpacks and world snapshots portable and recoverable.</p>
+<p align="center"><strong>Proposed formats</strong><br />
+<code>.qlprofile</code> · <code>.qlpack</code> · <code>.qlworld</code> · <code>.qlsnapshot</code> · <code>.qlmanifest</code></p>
+<p align="center"><a href="docs/ARCHITECTURE.md">Architecture notes</a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Format details and validation gates</a></p>
 
-```text
-QuarcLight/
-├── apps/desktop/       # Planned desktop application boundary
-├── crates/
-│   ├── quarc-core/     # Rust domain foundation
-│   └── quarc-cli/      # Diagnostic CLI and smoke tests
-├── assets/             # Official project artwork
-├── docs/               # Architecture and decisions
-├── scripts/            # Development utilities
-└── .github/            # CI, security and repository automation
-```
+<a name="development"></a>
+<h2 align="center">Development</h2>
 
-## Development
-
-The current workspace is intended for contributors and technical evaluation. It is **not** an end-user Minecraft installer.
-
-With a Rust/Cargo toolchain available:
+<p align="center">The project currently uses Rust. Verify the foundation with Cargo installed:</p>
 
 ```sh
 git clone https://github.com/QuarcLight/QuarcLight.git
 cd QuarcLight
-
-cargo fmt --all -- --check
-cargo clippy --workspace --all-targets --locked --offline -- -D warnings
 cargo test --workspace --locked --offline
-cargo build --workspace --locked --offline
 cargo run -p quarc-cli -- version
 ```
 
-A successful build verifies the current scaffold, not gameplay compatibility. CI covers Windows, Linux and macOS.
+<p align="center"><a href="docs/DEVELOPMENT.md">Build and verification guide</a> · <a href="CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/QuarcLight/QuarcLight/issues">Technical issues</a></p>
 
-## Join the community
+<h2 align="center">Community</h2>
 
-[**Official QuarcLight Discord →**](https://discord.gg/8RdsDNWYTj)
+<p align="center"><a href="https://discord.gg/8RdsDNWYTj"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-community-button-mobile.svg" /><img src="assets/readme/quarc-community-button.svg" alt="Join Discord: follow QuarcLight development, share ideas, and help shape what comes next." width="100%" /></picture></a></p>
 
-Discord is the single official hub for announcements, community discussion, support, events and early testing. GitHub holds source code, roadmap and technical issues. Join the server and choose the notification roles that interest you.
+<p align="center">Discord is the official hub for announcements, discussion, support and early testing.</p>
 
-## Follow development
+<h2 align="center">Security</h2>
 
-| Resource | Purpose |
-| :--- | :--- |
-| [Public roadmap](https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md) | Planned milestones and acceptance gates |
-| [Performance methodology](https://github.com/QuarcLight/roadmap/blob/main/PERFORMANCE.md) | Benchmark design and measurement discipline |
-| [Development changelog](https://github.com/QuarcLight/roadmap/blob/main/CHANGELOG.md) | Verified progress and future release notes |
-| [Discord community](https://discord.gg/8RdsDNWYTj) | Official news, support, community ideas and testing |
-| [Technical issues](https://github.com/QuarcLight/QuarcLight/issues) | Reproducible technical reports |
-| [Contributing](CONTRIBUTING.md) | Review process and contribution rights |
+<p align="center">Required CI, CodeQL scanning, secret protection and protected branches are enabled.<br />
+Report vulnerabilities privately through our <a href="SECURITY.md">security policy</a>.<br />
+Signed releases are planned before public distribution.</p>
 
-## Security and trust
+<h2 align="center">License</h2>
 
-QuarcLight uses protected development branches, required CI and secret protection. CodeQL scanning and private vulnerability reporting are enabled. No security scanner guarantees the absence of vulnerabilities.
+<p align="center"><strong><a href="LICENSE">PolyForm Noncommercial 1.0.0</a></strong> · Source-available, not OSI-approved open source.</p>
 
-Report security concerns through the [security policy](SECURITY.md), not public issue comments. Never share access tokens, personal files or private worlds. Signed official releases and provenance verification are planned before public distribution.
+<p align="center"><strong>Permitted:</strong> personal use, study, noncommercial modifications and redistribution under the license.<br />
+<strong>Commercial use:</strong> monetized distributions, commercial servers or other use outside the license's permitted purposes require separate written permission. Contact the team in our <a href="https://discord.gg/8RdsDNWYTj">official Discord</a>.</p>
 
-## License
+<p align="center">The full license, including its specified exceptions, governs.<br />
+<a href="RIGHTS.md">Rights</a> · <a href="COMMERCIAL_RIGHTS.md">Commercial rights</a> · <a href="TRADEMARKS.md">Trademark policy</a></p>
 
-QuarcLight is available under the **[PolyForm Noncommercial License 1.0.0](LICENSE)** (source-available, not OSI-approved open source).
+<p align="center"><sub>QuarcLight is independent of Mojang and Microsoft. Minecraft and related marks belong to their respective owners. Official QuarcLight branding is separate from the software license; unofficial builds must not impersonate official releases.</sub></p>
 
-- ✅ **Permitted:** personal use, studying the code, noncommercial modification and redistribution under the license.
-- ❌ **Not authorized:** using QuarcLight or its components as part of commercial servers, paid distributions or other monetized offerings outside the license's permitted purposes without separate written permission.
-- 💼 **Commercial servers & partners:** contact the QuarcLight team in our [official Discord](https://discord.gg/8RdsDNWYTj) to discuss commercial licensing.
-
-The full license text (including its specified exceptions and permitted purposes) governs; this summary does not replace or modify it. See [Rights](RIGHTS.md) and [Commercial rights](COMMERCIAL_RIGHTS.md).
-
-## Official identity
-
-Official QuarcLight branding is separate from the software license. Review [Rights](RIGHTS.md), [Commercial rights](COMMERCIAL_RIGHTS.md) and [Trademark policy](TRADEMARKS.md). Unofficial community builds must not be represented as official QuarcLight releases.
-
-QuarcLight is independent of Mojang and Microsoft. Minecraft and related marks belong to their respective owners.
-
-<div align="center">
-  <sub>Built around a simple idea: the player should remain in control.</sub>
-</div>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-polished-footer-mobile.svg" /><img src="assets/readme/quarc-polished-footer.svg" alt="QuarcLight — From idea to implementation. The player should remain in control." width="100%" /></picture></p>
