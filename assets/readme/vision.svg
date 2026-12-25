@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="354" viewBox="0 0 1000 354" role="img">
+<g transform="translate(0 0)"><rect x="1" y="1" width="490" height="167" rx="17" fill="#0c0d12" stroke="#34373e" stroke-width="2"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="27" y="56" fill="#f4ead8" font-size="28" font-weight="700">Performance</text>
+<text x="27" y="99" fill="#c6c7cc" font-size="19">Measure startup, memory</text>
+<text x="27" y="126" fill="#c6c7cc" font-size="19">and download costs.</text></g>
+<g transform="translate(379 39)"><path d="M10 54a32 32 0 0 1 64 0" fill="none" stroke="#363b42" stroke-width="5"/><path d="M10 54a32 32 0 0 1 48-28" fill="none" stroke="#16cae5" stroke-width="5" stroke-linecap="round"/><path d="m42 54 17-22" stroke="#f4ead8" stroke-width="3.5" stroke-linecap="round"/><circle cx="42" cy="54" r="5" fill="#16cae5"/></g></g>
+<g transform="translate(508 0)"><rect x="1" y="1" width="490" height="167" rx="17" fill="#0c0d12" stroke="#34373e" stroke-width="2"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="27" y="56" fill="#f4ead8" font-size="28" font-weight="700">Player control</text>
+<text x="27" y="99" fill="#c6c7cc" font-size="19">Isolated instances and</text>
+<text x="27" y="126" fill="#c6c7cc" font-size="19">reversible updates.</text></g>
+<g transform="translate(379 39)"><path d="m42 10 29 16-29 17-29-17Z" fill="#f4ead8"/><path d="M13 26v32l29 17V43Z" fill="#9b9995"/><path d="M71 26v32L42 75V43Z" fill="#16cae5"/><path d="m50 56 6 4 10-11" fill="none" stroke="#0c0d12" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="translate(0 185)"><rect x="1" y="1" width="490" height="167" rx="17" fill="#0c0d12" stroke="#34373e" stroke-width="2"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="27" y="56" fill="#f4ead8" font-size="28" font-weight="700">World history</text>
+<text x="27" y="99" fill="#c6c7cc" font-size="19">Local snapshots and</text>
+<text x="27" y="126" fill="#c6c7cc" font-size="19">verified restore points.</text></g>
+<g transform="translate(379 39)"><path d="M25 17v50m0-25h17l21 25" fill="none" stroke="#16cae5" stroke-width="4" stroke-linecap="round"/><circle cx="25" cy="17" r="5" fill="#f4ead8"/><circle cx="25" cy="42" r="5" fill="#f4ead8"/><circle cx="25" cy="67" r="5" fill="#f4ead8"/><circle cx="63" cy="67" r="5" fill="#16cae5"/></g></g>
+<g transform="translate(508 185)"><rect x="1" y="1" width="490" height="167" rx="17" fill="#0c0d12" stroke="#34373e" stroke-width="2"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="27" y="56" fill="#f4ead8" font-size="28" font-weight="700">Creator tools</text>
+<text x="27" y="99" fill="#c6c7cc" font-size="19">Reproducible modpacks</text>
+<text x="27" y="126" fill="#c6c7cc" font-size="19">and dependency checks.</text></g>
+<g transform="translate(379 39)"><rect x="11" y="17" width="62" height="51" rx="7" fill="none" stroke="#16cae5" stroke-width="3"/><path d="M11 32h62" stroke="#16cae5" stroke-width="3"/><path d="M29 44h30M29 55h21" stroke="#f4ead8" stroke-width="3.5" stroke-linecap="round"/><circle cx="21" cy="44" r="2.5" fill="#16cae5"/><circle cx="21" cy="55" r="2.5" fill="#16cae5"/></g></g>
+</svg>

@@ -23,6 +23,11 @@
 
 Launching Minecraft should be simple. Managing dozens of mods, different instances and years of world history should not require guesswork. QuarcLight aims to make the entire workflow predictable, from preparing an instance to understanding an update and recovering from a failed change.
 
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/readme/vision-mobile.svg" />
+  <img src="assets/readme/vision.svg" alt="Planned: measured performance, isolated instances and reversible updates, versioned world snapshots, and reproducible modpack tools." width="100%" />
+</picture>
+
 | Design goal | Practical meaning |
 | :--- | :--- |
 | **Modern interface** | Responsive layouts, discoverable actions, keyboard navigation, localization, reduced motion and customization. |
