@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="164" viewBox="0 0 1000 164" role="img">
+  <rect x="1" y="1" width="998" height="162" rx="18" fill="#0c0d12" stroke="#34373e" stroke-width="2"/>
+  <path d="M461 23h78" stroke="#16cae5" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="500" y="63" font-size="34" font-weight="700" fill="#f4ead8">Quarc<tspan fill="#16cae5">Light</tspan></text>
+    <text x="500" y="100" font-size="23" font-weight="600" fill="#f4ead8">From idea to implementation.</text>
+    <text x="500" y="132" font-size="17" fill="#b9bbc0">The player should remain in control.</text>
+  </g>
+</svg>
