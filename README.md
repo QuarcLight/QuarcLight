@@ -7,6 +7,10 @@
     <a href="https://github.com/QuarcLight/QuarcLight/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/QuarcLight/QuarcLight/ci.yml?branch=main&style=for-the-badge&labelColor=0D1017&logo=github" alt="CI status" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20NC-FBEFDC?style=for-the-badge&labelColor=0D1017" alt="PolyForm Noncommercial 1.0.0" /></a>
   </p>
+  <p>
+    <a href="https://discord.gg/8RdsDNWYTj"><img src="https://img.shields.io/badge/COMMUNITY-JOIN%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1017" alt="Join Discord" /></a>
+    <a href="https://github.com/orgs/QuarcLight/projects/1"><img src="https://img.shields.io/badge/EXPLORE-PUBLIC%20ROADMAP-16CAE5?style=for-the-badge&logo=github&labelColor=0D1017" alt="Public interactive roadmap" /></a>
+  </p>
   <p><a href="https://github.com/orgs/QuarcLight/projects/1">Roadmap</a> · <a href="#quarclight-file-system">Architecture</a> · <a href="#development">Development</a> · <a href="https://discord.gg/8RdsDNWYTj">Discord</a></p>
 </div>
 
@@ -73,3 +77,10 @@ Required CI, CodeQL scanning, secret protection and protected branches are enabl
 The full license, including its specified exceptions, governs. [Rights](RIGHTS.md) · [Commercial rights](COMMERCIAL_RIGHTS.md) · [Trademark policy](TRADEMARKS.md)
 
 <sub>QuarcLight is independent of Mojang and Microsoft. Minecraft and related marks belong to their respective owners. Official QuarcLight branding is separate from the software license; unofficial builds must not impersonate official releases.</sub>
+
+---
+
+<div align="center">
+  <strong>QUARCLIGHT</strong><br />
+  <sub>From idea to implementation. Built around a simple idea: the player should remain in control.</sub>
+</div>
