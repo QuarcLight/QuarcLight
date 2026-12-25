@@ -24,8 +24,8 @@ The desktop launcher and features below are planned; no public playable build is
 
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/readme/vision-mobile.svg" />
-    <img src="assets/readme/vision.svg" alt="Planned: measured performance, isolated instances and reversible updates, local world snapshots, and reproducible modpacks." width="100%" />
+    <source media="(max-width: 600px)" srcset="assets/readme/quartz-vision-mobile.svg" />
+    <img src="assets/readme/quartz-vision.svg" alt="Planned: measured performance, isolated instances and reversible updates, local world snapshots, and reproducible modpacks." width="100%" />
   </picture>
 </div>
 
@@ -34,14 +34,14 @@ Accessibility, localization and customization are part of the <a href="https://g
 
 <h2 align="center">Roadmap</h2>
 
-<p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><img src="assets/readme/roadmap.svg" alt="Foundation is current; MVP, invited alpha, public beta and stable are planned." width="100%" /></a></p>
+<p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><img src="assets/readme/quartz-roadmap.svg" alt="Foundation is current; MVP, invited alpha, public beta and stable are planned." width="100%" /></a></p>
 
 <p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><strong>Live project board →</strong></a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Release gates</a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/CHANGELOG.md">Changelog</a></p>
 
 <a name="quarclight-file-system"></a>
 <h2 align="center">QuarcLight File System</h2>
 
-<p align="center"><img src="assets/readme/qlfs.svg" alt="Planned QLFS architecture: portable manifests, transactional storage and compatible Minecraft files." width="100%" /></p>
+<p align="center"><img src="assets/readme/quartz-qlfs.svg" alt="Planned QLFS architecture: portable manifests, transactional storage and compatible Minecraft files." width="100%" /></p>
 
 <p align="center">QLFS is a proposed application-level storage layer, not an operating system filesystem.<br />It aims to make profiles, modpacks and world snapshots portable and recoverable.</p>
 <p align="center"><strong>Proposed formats</strong><br />
@@ -64,7 +64,7 @@ cargo run -p quarc-cli -- version
 
 <h2 align="center">Community</h2>
 
-<p align="center"><a href="https://discord.gg/8RdsDNWYTj"><img src="assets/readme/community.svg" alt="Join the official QuarcLight Discord." width="100%" /></a></p>
+<p align="center"><a href="https://discord.gg/8RdsDNWYTj"><img src="assets/readme/quartz-community.svg" alt="Join the official QuarcLight Discord." width="100%" /></a></p>
 
 <p align="center">Discord is the official hub for announcements, discussion, support and early testing.</p>
 
@@ -86,4 +86,4 @@ Signed releases are planned before public distribution.</p>
 
 <p align="center"><sub>QuarcLight is independent of Mojang and Microsoft. Minecraft and related marks belong to their respective owners. Official QuarcLight branding is separate from the software license; unofficial builds must not impersonate official releases.</sub></p>
 
-<p align="center"><img src="assets/readme/footer.svg" alt="QuarcLight — From idea to implementation. The player should remain in control." width="100%" /></p>
+<p align="center"><img src="assets/readme/quartz-footer.svg" alt="QuarcLight — From idea to implementation. The player should remain in control." width="100%" /></p>
