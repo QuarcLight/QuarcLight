@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Feature ideas and roadmap
+    url: https://github.com/QuarcLight/roadmap/discussions
+    about: Suggest and discuss product direction in the public roadmap.
+  - name: Private security reporting
+    url: https://github.com/QuarcLight/QuarcLight/security/advisories/new
+    about: Report vulnerabilities privately to maintainers.
