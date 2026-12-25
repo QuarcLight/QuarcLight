@@ -34,7 +34,7 @@ Accessibility, localization and customization are part of the <a href="https://g
 
 <h2 align="center">Roadmap</h2>
 
-<p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-polished-roadmap-mobile.svg" /><img src="assets/readme/quarc-polished-roadmap.svg" alt="Foundation is current; MVP, invited alpha, public beta and stable are planned." width="100%" /></picture></a></p>
+<p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-assembled-roadmap-mobile.svg" /><img src="assets/readme/quarc-assembled-roadmap.svg" alt="Foundation is current; MVP, invited alpha, public beta and stable are planned." width="100%" /></picture></a></p>
 
 <p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><strong>Live project board →</strong></a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Release gates</a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/CHANGELOG.md">Changelog</a></p>
 
