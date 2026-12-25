@@ -19,6 +19,22 @@ QuarcLight is an independent Minecraft: Java Edition launcher in development. Th
 - Performance: efficient downloads, deduplicated storage and measured startup latency.
 - Interface: modern design, keyboard navigation, localization, reduced motion and customization.
 
+## Planned QuarcLight File System (QLFS) and native file formats
+
+QuarcLight plans its own cross-platform **virtual file system / storage layer** for launcher-managed content, built on the host OS filesystem. QLFS is a working name, not an implemented or kernel-level disk filesystem. The design will use versioned manifests, content-addressed deduplication, transactional updates, integrity verification and isolated profiles/worlds. Snapshots and rollback must work safely after interruptions. Minecraft will still receive ordinary compatible game files; users will retain import/export and recovery options.
+
+Proposed native extensions (working names, to be validated):
+
+| Extension | Planned purpose |
+|---|---|
+| `.qlprofile` | Portable launcher instance/profile manifest: game version, loader, settings and dependency references |
+| `.qlpack` | Versioned modpack manifest or package with compatibility and integrity metadata |
+| `.qlworld` | Portable world archive with recovery metadata, retaining standard Minecraft world compatibility |
+| `.qlsnapshot` | Versioned snapshot/rollback manifest, with verified restore and deduplicated content references |
+| `.qlmanifest` | Structured content manifest for file hashes, provenance and reproducible installations |
+
+Development gates: specify formats and schema migration; implement atomic writes and content verification; test safe archive extraction, corrupted and interrupted writes, cross-platform imports/exports; benchmark space use and startup vs existing layouts. Credentials and private keys must never be stored in shareable packages. Prefer documented, interoperable formats rather than vendor lock-in. File associations, extension names and exact storage design are provisional until validated.
+
 Roadmap priorities can change based on testing and community feedback. No AI features are planned. We will publish progress without exposing private source code.
 
 ## Internal engineering sequence
