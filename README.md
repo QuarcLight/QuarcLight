@@ -3,13 +3,13 @@
   <h2>Your game. Your worlds. Your control.</h2>
   <p>An independent, source-available Minecraft: Java Edition launcher in development.</p>
   <p>
-    <a href="https://github.com/orgs/QuarcLight/projects/1"><img src="https://img.shields.io/badge/stage-pre--alpha-F9EEDE?style=flat-square&labelColor=0A0B10" alt="Pre-alpha" /></a>
-    <a href="https://github.com/QuarcLight/QuarcLight/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/QuarcLight/QuarcLight/ci.yml?branch=main&style=flat-square&labelColor=0A0B10&logo=github" alt="CI status" /></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20NC-F9EEDE?style=flat-square&labelColor=0A0B10" alt="PolyForm Noncommercial 1.0.0" /></a>
+    <a href="https://github.com/orgs/QuarcLight/projects/1"><img src="https://img.shields.io/badge/stage-pre--alpha-F9EEDE?style=for-the-badge&labelColor=0A0B10" alt="Pre-alpha" /></a>
+    <a href="https://github.com/QuarcLight/QuarcLight/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/QuarcLight/QuarcLight/ci.yml?branch=main&style=for-the-badge&labelColor=0A0B10&logo=github" alt="CI status" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20NC-F9EEDE?style=for-the-badge&labelColor=0A0B10" alt="PolyForm Noncommercial 1.0.0" /></a>
   </p>
   <p>
-    <a href="https://discord.gg/8RdsDNWYTj"><img src="https://img.shields.io/badge/COMMUNITY-JOIN%20DISCORD-F9EEDE?style=flat-square&logo=discord&logoColor=white&labelColor=0A0B10" alt="Join Discord" /></a>
-    <a href="https://github.com/orgs/QuarcLight/projects/1"><img src="https://img.shields.io/badge/EXPLORE-PUBLIC%20ROADMAP-F9EEDE?style=flat-square&logo=github&labelColor=0A0B10" alt="Public interactive roadmap" /></a>
+    <a href="https://discord.gg/8RdsDNWYTj"><img src="https://img.shields.io/badge/COMMUNITY-JOIN%20DISCORD-F9EEDE?style=for-the-badge&logo=discord&logoColor=white&labelColor=0A0B10" alt="Join Discord" /></a>
+    <a href="https://github.com/orgs/QuarcLight/projects/1"><img src="https://img.shields.io/badge/EXPLORE-PUBLIC%20ROADMAP-F9EEDE?style=for-the-badge&logo=github&labelColor=0A0B10" alt="Public interactive roadmap" /></a>
   </p>
   <p><a href="https://github.com/orgs/QuarcLight/projects/1">Roadmap</a> · <a href="#quarclight-file-system">Architecture</a> · <a href="#development">Development</a> · <a href="https://discord.gg/8RdsDNWYTj">Discord</a></p>
 </div>
