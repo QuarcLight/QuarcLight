@@ -35,7 +35,7 @@ Proposed native extensions (working names, to be validated):
 
 Development gates: specify formats and schema migration; implement atomic writes and content verification; test safe archive extraction, corrupted and interrupted writes, cross-platform imports/exports; benchmark space use and startup vs existing layouts. Credentials and private keys must never be stored in shareable packages. Prefer documented, interoperable formats rather than vendor lock-in. File associations, extension names and exact storage design are provisional until validated.
 
-Roadmap priorities can change based on testing and community feedback. No AI features are planned. We will publish progress without exposing private source code.
+Roadmap priorities can change based on testing and community feedback. No AI features are planned. Development progress and launcher source follow the noncommercial source-access policy; infrastructure, secrets and user data remain private.
 
 ## Internal engineering sequence
 

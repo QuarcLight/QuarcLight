@@ -1,11 +1,9 @@
-# Commercial rights and source-access policy
+# Commercial rights
 
-**Current status: private code; no public software license has been granted.**
+QuarcLight software is licensed under [PolyForm Noncommercial 1.0.0](LICENSE). Noncommercial use, modification and redistribution are permitted under its terms. The standard license text, including permitted uses, exceptions and applicable legal rights, controls.
 
-QuarcLight is an independently developed project. The project rights holders retain commercial licensing, distribution and monetization rights in their own material. Access to a repository, source listing, test build or community preview does not by itself grant permission to sell, commercially redistribute, monetize, sublicense or distribute modified copies of QuarcLight.
+The rights holders retain the ability to grant separate commercial licenses for material they own. Selling or monetizing a distribution, fork, hosted service or derivative is not generally authorized by the noncommercial license. Commercial use outside the license requires separate written authorization from the relevant rights holders.
 
-Any commercial license requires separate written authorization from the relevant rights holders. Independent projects remain free to develop their own software without copying protected QuarcLight material; third-party components retain their respective licenses.
+Independent projects remain free to develop their own software without copying protected QuarcLight material. Contributors retain their own rights unless a separate valid agreement provides otherwise. No rights are transferred by this policy.
 
-The intended future source-access model is under review. A restriction on commercial use is source-available, not an OSI open-source license. A public GitHub repository necessarily permits platform-level viewing and forking under GitHub's terms; repository visibility must not be changed until the actual distribution and modification permissions have been approved.
-
-Only official QuarcLight builds are authorized to use the official identity as their own. See TRADEMARKS.md. This statement does not override applicable law or third-party rights, and is not a final public software license.
+Official QuarcLight branding and release identity are separate from the software license. Identify community forks as unofficial; follow [TRADEMARKS](TRADEMARKS.md).

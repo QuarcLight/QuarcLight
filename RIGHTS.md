@@ -1,7 +1,9 @@
 # Project rights
 
-QuarcLight source code is maintained in a private repository. No public license to copy, distribute, modify, sell or use this code is granted by repository access. Any authorized use must follow the rights holder's separate written permission and applicable third-party licenses.
+QuarcLight software is available under the [PolyForm Noncommercial License 1.0.0](LICENSE), except where a file specifies different applicable terms. Noncommercial use, modification and redistribution are allowed under the license. This is source-available software, not an OSI-approved open-source license.
 
-The QuarcLight name and original visual identity are distinct from third-party projects. Public roadmap material and released software do not grant permission to imply official endorsement. Third-party components retain their own licenses and notices. Do not incorporate GPL or other incompatible components into closed-source distributed software without reviewing the obligations.
+Required Notice: Copyright (c) 2026 the QuarcLight contributors.
 
-This is a repository policy, not a substitute for a release license or legal review.
+Commercial use outside the license's permitted purposes requires separate written authorization from the relevant rights holders. See [commercial rights](COMMERCIAL_RIGHTS.md). The QuarcLight name, logo and official visual identity, including assets/quarclight-banner.png, are excluded from the software license and subject to [brand policy](TRADEMARKS.md). No endorsement or permission to impersonate official releases is granted.
+
+Third-party components retain their own copyrights and licenses. Contributors must establish rights and compatibility for every imported component. QuarcLight is independent of Mojang and Microsoft.

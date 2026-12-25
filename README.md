@@ -2,7 +2,7 @@
 
 # QuarcLight
 
-Private development repository for the next-generation independent Minecraft Java Edition launcher.
+Source-available development repository for the next-generation independent Minecraft Java Edition launcher.
 
 **Status:** pre-alpha. This repository contains a dependency-free Rust workspace and diagnostic CLI, not a runnable Minecraft launcher yet.
 
@@ -24,4 +24,4 @@ cargo run -p quarc-cli -- version
 
 Read [CONTRIBUTING](CONTRIBUTING.md), [security policy](SECURITY.md), [architecture](docs/ARCHITECTURE.md) and [rights](RIGHTS.md). Public direction: [QuarcLight roadmap](https://github.com/QuarcLight/roadmap).
 
-This project is independent of Mojang and Microsoft. Source code is private; no public software license is granted.
+This project is independent of Mojang and Microsoft. Software is licensed under [PolyForm Noncommercial 1.0.0](LICENSE). Noncommercial forks are permitted under the license. Commercial use outside its scope requires separate permission. Official branding is separate; see [RIGHTS](RIGHTS.md) and [TRADEMARKS](TRADEMARKS.md).
