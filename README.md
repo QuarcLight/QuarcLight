@@ -8,8 +8,9 @@
     <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md"><img src="https://img.shields.io/badge/stage-pre--alpha-16CAE5?style=for-the-badge&labelColor=0D1017" alt="Stage: pre-alpha" /></a>
     <a href="https://github.com/QuarcLight/QuarcLight/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/QuarcLight/QuarcLight/ci.yml?branch=main&style=for-the-badge&labelColor=0D1017" alt="CI status" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20NC%201.0.0-FBEFDC?style=for-the-badge&labelColor=0D1017" alt="PolyForm Noncommercial 1.0.0" /></a>
+    <a href="https://discord.gg/8RdsDNWYTj"><img src="https://img.shields.io/badge/Discord-join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1017" alt="Join the official QuarcLight Discord" /></a>
   </p>
-  <p><a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Roadmap</a> · <a href="https://github.com/QuarcLight/roadmap/discussions">Discussions</a> · <a href="https://github.com/QuarcLight/QuarcLight/issues">Issues</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="SECURITY.md">Security</a></p>
+  <p><a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Roadmap</a> · <a href="https://discord.gg/8RdsDNWYTj">Official Discord</a> · <a href="https://github.com/QuarcLight/QuarcLight/issues">Issues</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="SECURITY.md">Security</a></p>
 </div>
 
 ---
@@ -82,6 +83,12 @@ cargo run -p quarc-cli -- version
 
 A successful build verifies the current scaffold, not gameplay compatibility. CI covers Windows, Linux and macOS.
 
+## Join the community
+
+[**Official QuarcLight Discord →**](https://discord.gg/8RdsDNWYTj)
+
+Discord is the single official hub for announcements, community discussion, support, events and early testing. GitHub holds source code, roadmap and technical issues. Join the server and choose the notification roles that interest you.
+
 ## Follow development
 
 | Resource | Purpose |
@@ -89,7 +96,7 @@ A successful build verifies the current scaffold, not gameplay compatibility. CI
 | [Public roadmap](https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md) | Planned milestones and acceptance gates |
 | [Performance methodology](https://github.com/QuarcLight/roadmap/blob/main/PERFORMANCE.md) | Benchmark design and measurement discipline |
 | [Development changelog](https://github.com/QuarcLight/roadmap/blob/main/CHANGELOG.md) | Verified progress and future release notes |
-| [Discussions](https://github.com/QuarcLight/roadmap/discussions) | Community ideas and product feedback |
+| [Discord community](https://discord.gg/8RdsDNWYTj) | Official news, support, community ideas and testing |
 | [Technical issues](https://github.com/QuarcLight/QuarcLight/issues) | Reproducible technical reports |
 | [Contributing](CONTRIBUTING.md) | Review process and contribution rights |
 
@@ -99,9 +106,17 @@ QuarcLight uses protected development branches, required CI and secret protectio
 
 Report security concerns through the [security policy](SECURITY.md), not public issue comments. Never share access tokens, personal files or private worlds. Signed official releases and provenance verification are planned before public distribution.
 
-## License & identity
+## License
 
-QuarcLight software is **source-available** under the [PolyForm Noncommercial License 1.0.0](LICENSE). Noncommercial forks are permitted under the license; commercial uses outside its scope require separate written permission from relevant rights holders. This is not an OSI-approved open-source license.
+QuarcLight is available under the **[PolyForm Noncommercial License 1.0.0](LICENSE)** (source-available, not OSI-approved open source).
+
+- ✅ **Permitted:** personal use, studying the code, noncommercial modification and redistribution under the license.
+- ❌ **Not authorized:** using QuarcLight or its components as part of commercial servers, paid distributions or other monetized offerings outside the license's permitted purposes without separate written permission.
+- 💼 **Commercial servers & partners:** contact the QuarcLight team in our [official Discord](https://discord.gg/8RdsDNWYTj) to discuss commercial licensing.
+
+The full license text (including its specified exceptions and permitted purposes) governs; this summary does not replace or modify it. See [Rights](RIGHTS.md) and [Commercial rights](COMMERCIAL_RIGHTS.md).
+
+## Official identity
 
 Official QuarcLight branding is separate from the software license. Review [Rights](RIGHTS.md), [Commercial rights](COMMERCIAL_RIGHTS.md) and [Trademark policy](TRADEMARKS.md). Unofficial community builds must not be represented as official QuarcLight releases.
 
