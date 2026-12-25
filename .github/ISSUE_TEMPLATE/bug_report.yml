@@ -1,0 +1,40 @@
+name: Technical bug report
+description: Report a reproducible problem in the current source or an authorized build
+title: "[Bug] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "QuarcLight is pre-alpha and no public launcher build is released. Search existing issues first. Never post credentials, unredacted logs, private worlds or vulnerability details."
+  - type: input
+    id: version
+    attributes:
+      label: Build / commit
+      placeholder: "Commit SHA or authorized build version"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating system
+      options: [Windows, macOS, Linux, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      placeholder: "1. Run ...\n2. Observe ..."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: redacted
+    attributes:
+      label: Redacted logs or screenshots (optional)
+      description: "Remove secrets and personal information; private security reports belong in Security."
