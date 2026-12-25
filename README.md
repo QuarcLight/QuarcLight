@@ -64,7 +64,7 @@ cargo run -p quarc-cli -- version
 
 <h2 align="center">Community</h2>
 
-<p align="center"><a href="https://discord.gg/8RdsDNWYTj"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-brand-community-mobile.svg" /><img src="assets/readme/quarc-brand-community.svg" alt="Join Discord: follow QuarcLight development, share ideas, and help shape what comes next." width="100%" /></picture></a></p>
+<p align="center"><a href="https://discord.gg/8RdsDNWYTj"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-community-button-mobile.svg" /><img src="assets/readme/quarc-community-button.svg" alt="Join Discord: follow QuarcLight development, share ideas, and help shape what comes next." width="100%" /></picture></a></p>
 
 <p align="center">Discord is the official hub for announcements, discussion, support and early testing.</p>
 
