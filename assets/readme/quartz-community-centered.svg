@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="206" viewBox="0 0 1000 206" role="img">
+  <rect x="1" y="1" width="998" height="204" rx="18" fill="#0c0d12" stroke="#34373e" stroke-width="2"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="500" y="56" font-size="30" font-weight="700" fill="#f4ead8">Build QuarcLight with us.</text>
+    <text x="500" y="86" font-size="18" fill="#b9bbc0">News, discussion, support and early testing.</text>
+    <rect x="383" y="113" width="234" height="58" rx="12" fill="#16cae5"/>
+    <text x="500" y="148" font-size="19" font-weight="700" fill="#0c0d12">Join Discord  →</text>
+  </g>
+</svg>
