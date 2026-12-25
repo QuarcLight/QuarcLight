@@ -106,21 +106,13 @@ QuarcLight uses protected development branches, required CI and secret protectio
 
 Report security concerns through the [security policy](SECURITY.md), not public issue comments. Never share access tokens, personal files or private worlds. Signed official releases and provenance verification are planned before public distribution.
 
-## License / Лицензия
+## License
 
 QuarcLight is available under the **[PolyForm Noncommercial License 1.0.0](LICENSE)** (source-available, not OSI-approved open source).
 
 - ✅ **Permitted:** personal use, studying the code, noncommercial modification and redistribution under the license.
 - ❌ **Not authorized:** using QuarcLight or its components as part of commercial servers, paid distributions or other monetized offerings outside the license's permitted purposes without separate written permission.
 - 💼 **Commercial servers & partners:** contact the QuarcLight team in our [official Discord](https://discord.gg/8RdsDNWYTj) to discuss commercial licensing.
-
----
-
-Проект распространяется под лицензией **[PolyForm Noncommercial 1.0.0](LICENSE)**.
-
-- ✅ **Разрешено:** личное использование, изучение кода, некоммерческие модификации и распространение в рамках лицензии.
-- ❌ **Не разрешено без отдельной лицензии:** коммерческое использование лаунчера или его компонентов, включая монетизируемые серверы и платные сборки, если такое использование выходит за рамки разрешённых лицензией целей.
-- 💼 **Для владельцев коммерческих серверов и партнёров:** напишите команде QuarcLight в [официальном Discord](https://discord.gg/8RdsDNWYTj) для обсуждения условий коммерческой лицензии.
 
 The full license text (including its specified exceptions and permitted purposes) governs; this summary does not replace or modify it. See [Rights](RIGHTS.md) and [Commercial rights](COMMERCIAL_RIGHTS.md).
 
