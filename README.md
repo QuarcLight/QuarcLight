@@ -24,8 +24,8 @@ The desktop launcher and features below are planned; no public playable build is
 
 <div align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/readme/quarc-brand-vision-mobile.svg" />
-    <img src="assets/readme/quarc-brand-vision.svg" alt="Planned: measured performance, isolated instances and reversible updates, local world snapshots, and reproducible modpacks." width="100%" />
+    <source media="(max-width: 600px)" srcset="assets/readme/quarc-night-vision-mobile.svg" />
+    <img src="assets/readme/quarc-night-vision.svg" alt="Planned: measured performance, isolated instances and reversible updates, local world snapshots, and reproducible modpacks." width="100%" />
   </picture>
 </div>
 
@@ -34,14 +34,14 @@ Accessibility, localization and customization are part of the <a href="https://g
 
 <h2 align="center">Roadmap</h2>
 
-<p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-brand-roadmap-mobile.svg" /><img src="assets/readme/quarc-brand-roadmap.svg" alt="Foundation is current; MVP, invited alpha, public beta and stable are planned." width="100%" /></picture></a></p>
+<p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-night-roadmap-mobile.svg" /><img src="assets/readme/quarc-night-roadmap.svg" alt="Foundation is current; MVP, invited alpha, public beta and stable are planned." width="100%" /></picture></a></p>
 
 <p align="center"><a href="https://github.com/orgs/QuarcLight/projects/1"><strong>Live project board →</strong></a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Release gates</a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/CHANGELOG.md">Changelog</a></p>
 
 <a name="quarclight-file-system"></a>
 <h2 align="center">QuarcLight File System</h2>
 
-<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-brand-qlfs-mobile.svg" /><img src="assets/readme/quarc-brand-qlfs.svg" alt="Planned QLFS architecture: portable manifests, transactional storage and compatible Minecraft files." width="100%" /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-night-qlfs-mobile.svg" /><img src="assets/readme/quarc-night-qlfs.svg" alt="Planned QLFS architecture: portable manifests, transactional storage and compatible Minecraft files." width="100%" /></picture></p>
 
 <p align="center">QLFS is a proposed application-level storage layer, not an operating system filesystem.<br />It aims to make profiles, modpacks and world snapshots portable and recoverable.</p>
 <p align="center"><strong>Proposed formats</strong><br />
