@@ -1,0 +1,7 @@
+# Maintainership. Requires an enforced CODEOWNERS rule to block merges.
+* @saint-mersie
+/.github/ @saint-mersie
+/crates/quarc-core/ @saint-mersie
+/RIGHTS.md @saint-mersie
+/TRADEMARKS.md @saint-mersie
+/COMMERCIAL_RIGHTS.md @saint-mersie

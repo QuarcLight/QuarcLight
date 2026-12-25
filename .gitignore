@@ -21,3 +21,12 @@
 /.vscode/
 .DS_Store
 Thumbs.db
+
+# Additional local secrets and captures
+*.jks
+*.keystore
+*.har
+credentials.json
+token.json
+bot-token.xml
+config.local.json
