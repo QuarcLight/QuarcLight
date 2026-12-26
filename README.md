@@ -68,6 +68,8 @@ cargo run -p quarc-cli -- version
 
 <p align="center">Discord is the official hub for announcements, discussion, support and early testing.</p>
 
+<p align="center">Project email: <a href="mailto:quarclight@gmail.com">quarclight@gmail.com</a></p>
+
 <h2 align="center">Security</h2>
 
 <p align="center">Required CI, CodeQL scanning, secret protection and protected branches are enabled.<br />
