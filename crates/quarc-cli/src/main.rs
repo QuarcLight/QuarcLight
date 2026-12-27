@@ -41,8 +41,8 @@ fn profiles(args: &[OsString]) -> std::io::Result<()> {
         .collect::<Result<Vec<_>, _>>()?;
     match (action.to_str(), fields.as_slice()) {
         (Some("create"), fields) if fields.len() == 6 => {
-            let profile = register(root, fields, |id, event| eprintln!("{id} {event:?}"))?;
-            println!("Created {}", profile.id());
+            register(root, fields, |_, event| eprintln!("{event:?}"))?;
+            println!("Created local profile");
         }
         (Some("list"), []) => {
             for (id, result) in list(root)? {

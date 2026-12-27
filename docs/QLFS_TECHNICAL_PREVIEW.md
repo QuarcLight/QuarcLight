@@ -17,7 +17,7 @@ QuarcLight File System (QLFS) is a Rust application-level storage foundation, no
 
 ## Verification
 
-The workspace includes normal automated Rust tests and explicitly ignored higher-cost/isolated test fixtures. The normal test suite never needs a valuable personal world or game account.
+Profile creation emits a generic result and progress status; query the explicit list or inspect command when an identifier is needed. The workspace includes normal automated Rust tests and explicitly ignored higher-cost/isolated test fixtures. The normal test suite never needs a valuable personal world or game account.
 
     cargo fetch --locked
     cargo fmt --all -- --check

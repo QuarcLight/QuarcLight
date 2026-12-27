@@ -78,15 +78,29 @@ fn profile_lifecycle() {
         invalid[index] = bad;
         assert!(!call("create", &invalid).status.success());
     }
-    let create = |input: &[&str]| {
-        let result = call("create", input);
+    let list_ids = || {
+        let result = call("list", &[]);
         assert!(result.status.success());
         String::from_utf8(result.stdout)
             .unwrap()
-            .trim()
-            .strip_prefix("Created ")
-            .unwrap()
-            .to_owned()
+            .lines()
+            .map(|line| line.split_whitespace().next().unwrap().to_owned())
+            .collect::<std::collections::BTreeSet<_>>()
+    };
+    let create = |input: &[&str]| {
+        let before = list_ids();
+        let result = call("create", input);
+        assert!(result.status.success());
+        let stdout = String::from_utf8(result.stdout).unwrap();
+        let stderr = String::from_utf8(result.stderr).unwrap();
+        let after = list_ids();
+        let new = after.difference(&before).collect::<Vec<_>>();
+        assert_eq!(new.len(), 1);
+        let id = new[0].clone();
+        assert!(!stdout.contains(&id), "create result must not disclose ID");
+        assert!(!stderr.contains(&id), "progress log must not disclose ID");
+        assert_eq!(stdout.trim(), "Created local profile");
+        id
     };
     let first = create(&fields);
     let mut changed = fields;

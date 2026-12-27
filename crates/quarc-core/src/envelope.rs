@@ -66,10 +66,15 @@ pub(crate) fn seal(data: &[u8], password: &Password, context: &[u8]) -> Result<V
     if data.is_empty() || data.len() > MAX {
         return Err(Rejected);
     }
+    // The fixed suite prefix is public format metadata, never KDF input.
+    // Generate the salt separately so its randomness and length are explicit.
+    let mut salt = [0u8; 16];
+    getrandom::getrandom(&mut salt).map_err(|_| Rejected)?;
+    let key = password.derive(&salt)?;
     let mut h = vec![0; HEADER];
     h[..SALT].copy_from_slice(SUITE);
-    getrandom::getrandom(&mut h[SALT..]).map_err(|_| Rejected)?;
-    let key = password.derive(&h[SALT..KEY_ID])?;
+    h[SALT..KEY_ID].copy_from_slice(&salt);
+    getrandom::getrandom(&mut h[KEY_ID..]).map_err(|_| Rejected)?;
     let dek = Secret::generate().map_err(|_| Rejected)?;
     let wrapped = cipher(&*key)?
         .encrypt(
@@ -94,14 +99,19 @@ pub(crate) fn seal(data: &[u8], password: &Password, context: &[u8]) -> Result<V
     Ok(h)
 }
 
+fn validate_envelope_shape(blob: &[u8]) -> Result<()> {
+    if !(BODY + 17..=BODY + MAX + 16).contains(&blob.len()) || !blob.starts_with(SUITE) {
+        return Err(Rejected);
+    }
+    Ok(())
+}
+
 pub(crate) fn unseal(
     blob: &[u8],
     password: &Password,
     context: &[u8],
 ) -> Result<Zeroizing<Vec<u8>>> {
-    if !(BODY + 17..=BODY + MAX + 16).contains(&blob.len()) || !blob.starts_with(SUITE) {
-        return Err(Rejected);
-    }
+    validate_envelope_shape(blob)?;
     let key = password.derive(&blob[SALT..KEY_ID])?;
     let dek = Zeroizing::new(
         cipher(&*key)?
@@ -133,24 +143,27 @@ mod tests {
 
     #[test]
     fn bounds() {
-        let invalid = Password::new(vec![1]).unwrap();
+        // Malformed framing must be rejected before touching any KDF input.
+        // Exercise every invalid size and magic mutation without doing crypto
+        // on deliberately bogus buffers; authenticated() tests end-to-end.
         for len in 0..=BODY + MAX + 17 {
             let buf = vec![0; len];
-            assert!(unseal(&buf, &invalid, b"ctx").is_err());
+            assert!(validate_envelope_shape(&buf).is_err());
         }
         let p = Password::new(vec![1]).unwrap();
         let mut buf = vec![0; BODY + 17];
         buf[..SALT].copy_from_slice(SUITE);
+        assert!(validate_envelope_shape(&buf).is_ok());
         for i in 0..SALT {
             for v in [0, 255] {
                 if v != SUITE[i] {
                     buf[i] = v;
-                    assert!(unseal(&buf, &p, b"").is_err());
+                    assert!(validate_envelope_shape(&buf).is_err());
                     buf[i] = SUITE[i];
                 }
             }
         }
-        assert!(unseal(&vec![0; BODY + MAX + 17], &p, b"").is_err());
+        assert!(validate_envelope_shape(&vec![0; BODY + MAX + 17]).is_err());
         assert!(seal(&vec![0; MAX + 1], &p, b"").is_err());
     }
     #[test]
@@ -161,7 +174,7 @@ mod tests {
         for r in [SALT..KEY_ID, KEY_ID..WRAP, WRAP..DATA, DATA..HEADER] {
             assert!(a[r.clone()] != b[r]);
         }
-        for i in [KEY_ID, HEADER, BODY, a.len() - 1] {
+        for i in [0, SALT, KEY_ID, WRAP, DATA, HEADER, BODY, a.len() - 1] {
             let mut x = a.clone();
             x[i] ^= 1;
             assert!(unseal(&x, &p, b"ctx").is_err());
@@ -178,9 +191,11 @@ mod tests {
     fn measure_argon() {
         let p = Password::new(vec![1; 32]).unwrap();
         let mut times = Vec::new();
-        for i in 0..5 {
+        for _ in 0..5 {
+            let mut salt = [0u8; 16];
+            getrandom::getrandom(&mut salt).unwrap();
             let now = Instant::now();
-            std::hint::black_box(p.derive(&[i; 16]).unwrap());
+            std::hint::black_box(p.derive(&salt).unwrap());
             times.push(now.elapsed().as_micros());
         }
         eprintln!("argon_us={times:?}");
@@ -188,12 +203,14 @@ mod tests {
     #[test]
     #[ignore = "release only"]
     fn measure_aead() {
-        let c = cipher(&[12; 32]).unwrap();
+        let key = Secret::generate().unwrap();
+        let c = cipher(key.bytes()).unwrap();
         let data = [0u8; 8192];
+        let mut nonce = [0u8; 24];
+        getrandom::getrandom(&mut nonce).unwrap();
         let now = Instant::now();
         for i in 0u64..10000 {
-            let mut nonce = [0; 24];
-            nonce[..8].copy_from_slice(&i.to_be_bytes());
+            nonce[16..].copy_from_slice(&i.to_be_bytes());
             std::hint::black_box(c.encrypt(XNonce::from_slice(&nonce), &data[..]).unwrap());
         }
         eprintln!("aead_10000_us={}", now.elapsed().as_micros());
