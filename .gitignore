@@ -30,3 +30,7 @@ credentials.json
 token.json
 bot-token.xml
 config.local.json
+
+# Local QLFS private storage (never track private worlds or key records)
+.qlprivate-v1/
+*.qlkey
