@@ -15,8 +15,8 @@
 </div>
 
 <p align="center"><strong>Pre-alpha / Foundation</strong><br />
-The Rust workspace and diagnostic CLI are available for technical evaluation.<br />
-The desktop launcher and features below are planned; no public playable build is available yet.</p>
+The Rust workspace, QLFS storage foundation and diagnostic CLI are available for technical evaluation.<br />
+This is a technical source preview, not a playable launcher or a safe tool for personal Minecraft worlds.</p>
 
 <h2 align="center">Vision</h2>
 
@@ -43,10 +43,10 @@ Accessibility, localization and customization are part of the <a href="https://g
 
 <p align="center"><picture><source media="(max-width: 600px)" srcset="assets/readme/quarc-polished-qlfs-mobile.svg" /><img src="assets/readme/quarc-polished-qlfs.svg" alt="Planned QLFS architecture: portable manifests, transactional storage and compatible Minecraft files." width="100%" /></picture></p>
 
-<p align="center">QLFS is a proposed application-level storage layer, not an operating system filesystem.<br />It aims to make profiles, modpacks and world snapshots portable and recoverable.</p>
-<p align="center"><strong>Proposed formats</strong><br />
+<p align="center">QLFS is an application-level storage foundation, not an operating system filesystem.<br />Its experimental Rust implementation includes verified content storage, versioned descriptors, journal recovery and synthetic-world snapshots.</p>
+<p align="center"><strong>Versioned format foundations</strong><br />
 <code>.qlprofile</code> · <code>.qlpack</code> · <code>.qlworld</code> · <code>.qlsnapshot</code> · <code>.qlmanifest</code></p>
-<p align="center"><a href="docs/ARCHITECTURE.md">Architecture notes</a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Format details and validation gates</a></p>
+<p align="center"><a href="docs/QLFS_TECHNICAL_PREVIEW.md">Technical preview and limitations</a> · <a href="docs/ARCHITECTURE.md">Architecture notes</a> · <a href="https://github.com/QuarcLight/roadmap/blob/main/ROADMAP.md">Format details and validation gates</a></p>
 
 <a name="development"></a>
 <h2 align="center">Development</h2>
@@ -56,6 +56,7 @@ Accessibility, localization and customization are part of the <a href="https://g
 ```sh
 git clone https://github.com/QuarcLight/QuarcLight.git
 cd QuarcLight
+cargo fetch --locked
 cargo test --workspace --locked --offline
 cargo run -p quarc-cli -- version
 ```

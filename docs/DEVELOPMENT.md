@@ -24,6 +24,7 @@ With Rust and Cargo installed:
 git clone https://github.com/QuarcLight/QuarcLight.git
 cd QuarcLight
 
+cargo fetch --locked
 cargo fmt --all -- --check
 cargo clippy --workspace --all-targets --locked --offline -- -D warnings
 cargo test --workspace --locked --offline
@@ -31,7 +32,7 @@ cargo build --workspace --locked --offline
 cargo run -p quarc-cli -- version
 ```
 
-A successful build verifies the scaffold, not gameplay compatibility. CI covers Windows, Linux and macOS.
+A successful build verifies the technical foundation, not gameplay compatibility. See [QLFS technical preview](QLFS_TECHNICAL_PREVIEW.md) for the supported test boundary. Windows NTFS is the first target; portable code is also checked on the cross-platform CI matrix.
 
 Before contributing, read [CONTRIBUTING.md](../CONTRIBUTING.md). See [Architecture](ARCHITECTURE.md) for domain boundaries, the [protection plan](PROTECTION_PLAN.md) for security direction, and [SECURITY.md](../SECURITY.md) for private vulnerability reporting. Never include access tokens, personal files or private worlds in reports. Official release signing and provenance verification are planned.
 

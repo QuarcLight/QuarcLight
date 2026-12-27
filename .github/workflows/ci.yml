@@ -2,6 +2,7 @@ name: CI
 
 on:
   push:
+    branches: [main]
   pull_request:
 
 permissions:
@@ -24,6 +25,8 @@ jobs:
           persist-credentials: false
       - name: Set up Rust
         run: rustup toolchain install stable --profile minimal --component rustfmt --component clippy
+      - name: Fetch locked dependencies
+        run: cargo +stable fetch --locked
       - name: Format check
         run: cargo +stable fmt --all -- --check
       - name: Lint
